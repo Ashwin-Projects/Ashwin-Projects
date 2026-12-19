@@ -34,3 +34,13 @@ AI cameras that count people in shops, offices and stations can be fooled by tin
 ## Now
 
 Studying typographic and scene-text attacks on vision-language models: AI that reads images can be misled by text written in the scene, such as a sign or a note.
+
+<details>
+<summary><b>Other projects</b></summary>
+<br>
+
+- **[Prepline](https://github.com/Ashwin-Projects/Prepline):** measures how well a university computer science syllabus covers the topics companies ask about in technical interviews, and lists the gaps to prepare for.
+- **[Parsley](https://github.com/Ashwin-Projects/parsley):** turns plain-English instructions into code in a small, formally specified language, and checks its own output instead of asking you to trust it.
+- **[ResQLink](https://github.com/Ashwin-Projects/ResQlink):** a database system that matches emergency requests to available resources during floods and cyclones, and re-matches only the affected requests when supplies change.
+
+</details>
