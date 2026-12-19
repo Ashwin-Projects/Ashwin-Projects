@@ -24,3 +24,9 @@ AI cameras that count people in shops, offices and stations can be fooled by tin
 | **Overhead fisheye person detection**<br><sub>200 real WEPDTOF frames · RAPiD vs YOLO11n</sub> | On real ceiling-camera video, does a detector built for fisheye lenses find more people than a general one? | On this sample, yes: 54% of people found versus 19%. It found fewer people near the image edge (83% inner, 42% outer), a descriptive pattern only. Overlap with RAPiD's training footage is not ruled out. | [Report](https://github.com/Ashwin-Projects/yolo-fisheye-reliability/blob/main/report/report.pdf) · [Code](https://github.com/Ashwin-Projects/yolo-reliability-shift-attacks/tree/rapid-comparison-protocol) |
 
 <sub>**Pre-registered:** the analysis plan and decision rule were committed before the main run. **White-box PGD:** a standard attack that uses full knowledge of the model to find small, harmful pixel changes. **YOLO11n:** a small, widely used object detector. **RAPiD:** a detector designed for overhead fisheye cameras. **WEPDTOF:** a public dataset of real overhead fisheye video.</sub>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ashwin-Projects/yolo-fisheye-reliability/main/paper/figures/fig_auc_difference.png" width="600" alt="Left: histogram of per-person differences in attack resistance between the fisheye edge and a same-size centered copy, with the median just below zero. Right: estimates with 95% confidence intervals, all below zero.">
+  <br>
+  <sub>Fisheye study, 772 people. Bars left of zero mean the person at the image edge was easier to attack than the same-size person at the center. The typical difference is small, and its 95% confidence interval stays below zero.</sub>
+</p>
