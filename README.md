@@ -57,7 +57,7 @@ Studying typographic and scene-text attacks on vision-language models: AI that r
 ---
 
 <p align="center">
-  Happy to talk about robust and secure ML: reach me at ashwinlakshminarasimhan46@gmail.com.
+  Questions about my research? Email me at ashwinlakshminarasimhan46@gmail.com
   <br>
   <a href="https://www.linkedin.com/in/ashwin0024/">linkedin.com/in/ashwin0024</a> · <a href="mailto:ashwinlakshminarasimhan46@gmail.com">ashwinlakshminarasimhan46@gmail.com</a>
 </p>
