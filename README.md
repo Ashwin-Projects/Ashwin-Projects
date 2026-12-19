@@ -60,5 +60,5 @@ Studying typographic and scene-text attacks on vision-language models: AI that r
 <p align="center">
   Open to summer 2027 research internships in robust and secure ML.
   <br>
-  <a href="https://www.linkedin.com/in/ashwin0024/">linkedin.com/in/ashwin0024</a> · ashwinlakshminarasimhan46@gmail.com · https://www.kaggle.com/ash2406
+  <a href="https://www.linkedin.com/in/ashwin0024/">linkedin.com/in/ashwin0024</a> · <a href="mailto:ashwinlakshminarasimhan46@gmail.com">ashwinlakshminarasimhan46@gmail.com</a> · <a href="https://www.kaggle.com/ash2406">kaggle.com/ash2406</a>
 </p>
