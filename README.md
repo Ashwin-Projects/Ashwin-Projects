@@ -54,3 +54,11 @@ Studying typographic and scene-text attacks on vision-language models: AI that r
 - **Independent code audits and reproducible results.** Code is reviewed independently, every problem found is logged, and the reported numbers can be traced to committed result files.
 
 </details>
+
+---
+
+<p align="center">
+  Open to summer 2027 research internships in robust and secure ML.
+  <br>
+  <a href="https://www.linkedin.com/in/ashwin0024/">linkedin.com/in/ashwin0024</a> · [EMAIL PLACEHOLDER] · [KAGGLE PLACEHOLDER]
+</p>
