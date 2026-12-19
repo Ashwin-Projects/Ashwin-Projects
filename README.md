@@ -8,3 +8,9 @@
   <a href="[KAGGLE PLACEHOLDER]"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-4b5563?style=flat-square"></a>
   <!-- <a href="[GOOGLE SCHOLAR LINK]"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-4b5563?style=flat-square"></a> -->
 </p>
+
+## What I do
+
+AI cameras that count people in shops, offices and stations can be fooled by tiny image changes that a person would never notice. They can also get confused by wide-angle "fisheye" lenses that bend the picture. I measure when and why this happens, so that these systems can be made more reliable.
+
+<sub>For specialists: adversarial robustness, distribution shift and reliability of object detectors and vision-language models.</sub>
