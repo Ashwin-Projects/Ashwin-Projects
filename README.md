@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ashwin0024/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-4b5563?style=flat-square"></a>
   <a href="mailto:ashwinlakshminarasimhan46@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-4b5563?style=flat-square"></a>
-  <a href="https://www.kaggle.com/ash2406"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-4b5563?style=flat-square"></a>
   <!-- <a href="[GOOGLE SCHOLAR LINK]"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-4b5563?style=flat-square"></a> -->
 </p>
 
@@ -60,5 +59,5 @@ Studying typographic and scene-text attacks on vision-language models: AI that r
 <p align="center">
   Open to summer 2027 research internships in robust and secure ML.
   <br>
-  <a href="https://www.linkedin.com/in/ashwin0024/">linkedin.com/in/ashwin0024</a> · <a href="mailto:ashwinlakshminarasimhan46@gmail.com">ashwinlakshminarasimhan46@gmail.com</a> · <a href="https://www.kaggle.com/ash2406">kaggle.com/ash2406</a>
+  <a href="https://www.linkedin.com/in/ashwin0024/">linkedin.com/in/ashwin0024</a> · <a href="mailto:ashwinlakshminarasimhan46@gmail.com">ashwinlakshminarasimhan46@gmail.com</a>
 </p>
