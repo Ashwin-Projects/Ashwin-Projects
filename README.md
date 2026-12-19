@@ -44,3 +44,13 @@ Studying typographic and scene-text attacks on vision-language models: AI that r
 - **[ResQLink](https://github.com/Ashwin-Projects/ResQlink):** a database system that matches emergency requests to available resources during floods and cyclones, and re-matches only the affected requests when supplies change.
 
 </details>
+
+<details>
+<summary><b>How I work</b></summary>
+<br>
+
+- **Design documents before code.** Each study starts with a written plan of the question, method and analysis.
+- **Pre-registered confirmatory experiments.** The analysis plan and decision rule are committed before the main run, and pilot results are reported separately.
+- **Independent code audits and reproducible results.** Code is reviewed independently, every problem found is logged, and the reported numbers can be traced to committed result files.
+
+</details>
