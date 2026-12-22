@@ -50,7 +50,7 @@ Studying typographic and scene-text attacks on vision-language models: AI that r
 
 - **Design documents before code.** Each study starts with a written plan of the question, method and analysis.
 - **Pre-registered confirmatory experiments.** The analysis plan and decision rule are committed as timestamped git commits after any exploratory pilot and before the main run (not an external registry), and pilot results are reported separately.
-- **Independent code audits and reproducible results.** Code is reviewed independently, every problem found is logged, and the reported numbers can be traced to committed result files.
+- **Independent code audits and reproducible results.** Code and papers are audited in separate review sessions (AI-assisted), every problem found is logged, and the reported numbers can be traced to committed result files.
 
 </details>
 
