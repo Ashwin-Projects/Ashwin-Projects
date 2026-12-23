@@ -32,7 +32,7 @@ AI cameras that count people in shops, offices and stations can be fooled by tin
 
 ## Next
 
-Studying typographic and scene-text attacks on vision-language models: AI that reads images can be misled by text written in the scene, such as a sign or a note.
+Typographic and scene-text attacks on vision-language models: AI that reads images can be misled by text written in the scene, such as a sign or a note.
 
 <details>
 <summary><b>Other projects</b></summary>
