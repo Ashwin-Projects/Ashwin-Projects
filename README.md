@@ -3,6 +3,7 @@
 <p align="center">CSE undergrad obsessed with finding where vision models break.</p>
 
 <p align="center">
+  <a href="https://ashwin-projects.github.io/ashwin/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-4b5563?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/ashwin0024/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-4b5563?style=flat-square"></a>
   <a href="mailto:ashwinlakshminarasimhan46@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-4b5563?style=flat-square"></a>
   <!-- <a href="[GOOGLE SCHOLAR LINK]"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-4b5563?style=flat-square"></a> -->
@@ -59,5 +60,5 @@ Typographic and scene-text attacks on vision-language models: AI that reads imag
 <p align="center">
   Questions about my research? Email me at ashwinlakshminarasimhan46@gmail.com
   <br>
-  <a href="https://www.linkedin.com/in/ashwin0024/">linkedin.com/in/ashwin0024</a> · <a href="mailto:ashwinlakshminarasimhan46@gmail.com">ashwinlakshminarasimhan46@gmail.com</a>
+  <a href="https://ashwin-projects.github.io/ashwin/">ashwin-projects.github.io/ashwin</a> · <a href="https://www.linkedin.com/in/ashwin0024/">linkedin.com/in/ashwin0024</a> · <a href="mailto:ashwinlakshminarasimhan46@gmail.com">ashwinlakshminarasimhan46@gmail.com</a>
 </p>
